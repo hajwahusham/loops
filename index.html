@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Methods and loops</title>
+  </head>
+  <body>
+    <h1>Methods and Loops Example</h1>
+    <script>
+      var rand = "";
+      for (i = 0; i < 11; i++) {
+        rand += i + "<br>";
+        document.write(
+          "a random value: ",
+          Math.floor(Math.random() * 100) + "<br>"
+        );
+      }
+
+      // Displaying the current date
+      var date = new Date();
+      document.write("<br>" + "today's date is: " + date.getDate());
+
+      // rounding a number
+      var num = 3.141592653589793;
+      document.write(
+        "<br>" + "the rounded value of " + num + " is: " + Math.round(num)
+      );
+    </script>
+  </body>
+</html>
